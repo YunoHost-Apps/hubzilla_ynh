@@ -5,7 +5,7 @@ name = "Hubzilla"
 description.en = "Decentralized publication platform and social network"
 description.fr = "Plateforme de publication décentralisée et un réseau social"
 
-version = "11.4.3~ynh1"
+version = "12.0~ynh1"
 
 maintainers = []
 
@@ -40,13 +40,13 @@ ram.runtime = "50M"
 [resources]
     [resources.sources]
         [resources.sources.main]
-        url = "https://framagit.org/hubzilla/core/-/archive/11.4.3/core-11.4.3.tar.bz2"
-        sha256 = "a3a401e7be99410a3baf7e6f0ac576ed588a1783a1215613326ba1204ac04dec"
+        url = "https://framagit.org/hubzilla/core/-/archive/12.0/core-12.0.tar.bz2"
+        sha256 = "569ca12199718d251d278f493e51e8c0858b29c69e8977ed0142b8194e23b066"
         autoupdate.strategy = "latest_gitlab_release"
 
         [resources.sources.addons]
-        url = "https://framagit.org/hubzilla/addons/-/archive/11.4.3/addons-11.4.3.tar.bz2"
-        sha256 = "33d9db0e23fa5437cb7f258cfd8c2a58c61413f94151672cd1e1e126b4ca829f"
+        url = "https://framagit.org/hubzilla/addons/-/archive/12.0/addons-12.0.tar.bz2"
+        sha256 = "25dcdad6503ec38d9075183e6891813f50ffb4c9f8469007079444193ca8a949"
         autoupdate.strategy = "latest_gitlab_tag"
         autoupdate.upstream = "https://framagit.org/hubzilla/addons"
 
